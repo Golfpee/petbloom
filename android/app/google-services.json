@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "44104987531",
+    "project_id": "petbloom-4cc3e",
+    "storage_bucket": "petbloom-4cc3e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:44104987531:android:72e39bec8b476e277df58e",
+        "android_client_info": {
+          "package_name": "com.example.app_petbloom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOufvOP5a77VOork33Dl2Qk0_q2h9GeIk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

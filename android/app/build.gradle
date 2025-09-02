@@ -1,0 +1,49 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+android {
+    namespace "com.example.app_petbloom"
+    compileSdk 35
+    compileSdkVersion 35
+
+    defaultConfig {
+        applicationId "com.example.app_petbloom"
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName "1.0"
+        minSdkVersion 23
+        targetSdkVersion 35
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = "1.8"
+    }
+
+    buildTypes {
+        release {
+            signingConfig signingConfigs.debug
+        }
+    }
+}
+
+flutter {
+    source = "../.."
+}
+
+dependencies {
+    implementation platform("com.google.firebase:firebase-bom:33.14.0")
+    // เพิ่ม Firebase dependencies อื่นๆ ที่ต้องใช้ เช่น
+    // implementation 'com.google.firebase:firebase-analytics'
+}
+
+// ✅ สำคัญ: ต้องใส่ด้านล่างสุดของไฟล์นี้
+apply plugin: 'com.google.gms.google-services'
